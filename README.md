@@ -1,66 +1,66 @@
 # Tavares Christmas Cup 2026
 
-**Counter-Strike 2 | Online Group Stage & Playoffs | LAN Grand Final**
+**Counter-Strike 2 | Fase de Grupos e Playoffs Online | Grande Final LAN**
 
-- **Dates:** 20–23 December 2026
-- **Online competition:** 20–22 December 2026
-- **LAN Grand Final:** 23 December 2026
-- **LAN venue:** EXSAD Gaming Lounge, Barcelos, Portugal
-- **Maximum capacity:** 24 teams
-- **Minimum participation threshold:** 16 paid and confirmed teams
-- **Entry fee:** €50 per team
-- **Group stage:** Round Robin, Best-of-One (BO1)
-- **Grand Final:** Best-of-Three (BO3)
+- **Datas:** 20 a 23 de dezembro de 2026
+- **Competição online:** 20 a 22 de dezembro de 2026
+- **Grande Final LAN:** 23 de dezembro de 2026
+- **Local da final:** EXSAD Gaming Lounge, Barcelos, Portugal
+- **Número máximo:** 24 equipas
+- **Mínimo para a realização:** 16 equipas com inscrição e pagamento confirmados
+- **Taxa de inscrição:** 50 € por equipa
+- **Fase de grupos:** Todos contra Todos (Round Robin), Melhor de Um (BO1)
+- **Grande Final:** Melhor de Três (BO3)
 
-## Overview
+## Apresentação
 
-The Tavares Christmas Cup 2026 is a Counter-Strike 2 tournament featuring an online group stage and online playoffs, concluding with an in-person LAN Grand Final at EXSAD Gaming Lounge in Barcelos, Portugal.
+A Tavares Christmas Cup 2026 é um torneio de Counter-Strike 2 composto por uma fase de grupos online, seguida de playoffs online e uma Grande Final presencial (LAN) na EXSAD Gaming Lounge, em Barcelos, Portugal.
 
-The tournament requires at least 16 paid and confirmed teams to proceed. The maximum capacity is 24 teams. If the minimum threshold is not reached, the Organizer will cancel the event and refund all entry fees received.
+O torneio apenas será realizado se forem alcançadas, pelo menos, 16 equipas com inscrição e pagamento confirmados. A capacidade máxima é de 24 equipas. Caso o mínimo não seja atingido, a organização cancelará o evento e devolverá todas as taxas de inscrição recebidas.
 
-## Competition format
+## Formato da competição
 
-The exact group configuration depends on the final number of confirmed teams:
+A configuração dos grupos depende do número final de equipas confirmadas:
 
-| Confirmed teams | Group configuration | Teams advancing |
+| Equipas confirmadas | Configuração dos grupos | Equipas apuradas |
 |---|---|---|
-| 16–23 | 4 groups, distributed as evenly as possible | Top 2 from each group (8 teams) |
-| 24 | 6 groups of 4 teams | 6 group winners + 2 best runners-up (8 teams) |
+| 16 a 23 | 4 grupos, distribuídos de forma equilibrada | As 2 primeiras de cada grupo (8 equipas) |
+| 24 | 6 grupos de 4 equipas | 6 vencedoras dos grupos + 2 melhores segundos classificados (8 equipas) |
 
-All group matches are BO1 Round Robin. The eight qualified teams enter a single-elimination playoff bracket. Quarter-finals and semi-finals are played online. The Grand Final is played as a BO3 on LAN on 23 December.
+Todos os jogos da fase de grupos serão disputados em formato Todos contra Todos (Round Robin), BO1. As oito equipas apuradas avançam para um quadro de eliminação simples. Os quartos de final e as meias-finais serão disputados online. A Grande Final será um BO3 presencial, no dia 23 de dezembro.
 
-The Organizer will publish the final group allocation, seeding, match pairings and full timetable after registration closes.
+A organização publicará a composição definitiva dos grupos, a distribuição das equipas, os emparelhamentos e o calendário completo após o encerramento das inscrições.
 
-## Registration
+## Inscrições
 
-Each team pays **€50** to enter. Registration is only confirmed once the Organizer has received the completed registration details and payment. A maximum of 24 teams will be accepted.
+A inscrição tem o custo de **50 € por equipa**. A participação só fica confirmada depois de a organização receber os dados de inscrição completos e o respetivo pagamento. Serão aceites, no máximo, 24 equipas.
 
-- Minimum event threshold: 16 paid teams.
-- Maximum event capacity: 24 teams.
-- Maximum entry-fee revenue at full capacity: €1,200.
-- Entry fees are not the same as the prize pool. Any prize pool or additional awards will be announced separately by the Organizer.
+- Mínimo para a realização do torneio: 16 equipas pagas.
+- Capacidade máxima: 24 equipas.
+- Receita máxima das inscrições, com 24 equipas: 1.200 €.
+- A taxa de inscrição não corresponde automaticamente ao prémio monetário. Qualquer prémio ou recompensa adicional será anunciado separadamente pela organização.
 
-## Dates at a glance
+## Calendário resumido
 
-| Date | Stage | Location |
+| Data | Fase | Local |
 |---|---|---|
-| 20 December 2026 | Group Stage – Day 1 | Online |
-| 21 December 2026 | Group Stage – Day 2 / completion | Online |
-| 22 December 2026 | Quarter-finals and Semi-finals | Online |
-| 23 December 2026 | Grand Final (BO3) | EXSAD Gaming Lounge, Barcelos |
+| 20 de dezembro de 2026 | Fase de Grupos — Dia 1 | Online |
+| 21 de dezembro de 2026 | Fase de Grupos — Dia 2 / conclusão | Online |
+| 22 de dezembro de 2026 | Quartos de Final e Meias-Finais | Online |
+| 23 de dezembro de 2026 | Grande Final BO3 | EXSAD Gaming Lounge, Barcelos |
 
-All times will be published in **Central European Time (CET, UTC+1)**. The official match schedule will be published in `SCHEDULE.md` and communicated through the tournament's official channels.
+Todos os horários serão apresentados em **Hora da Europa Central (CET, UTC+1)**. O calendário oficial será publicado em `SCHEDULE.md` e divulgado nos canais oficiais do torneio.
 
-## Official documents
+## Documentos oficiais
 
-- [`RULEBOOK.md`](RULEBOOK.md) — competition rules and regulations.
-- [`SCHEDULE.md`](SCHEDULE.md) — event timetable and match-day structure.
-- [`VALVE.md`](VALVE.md) — Valve tournament requirements and VRS considerations.
+- [`RULEBOOK.md`](RULEBOOK.md) — regulamento e regras da competição.
+- [`SCHEDULE.md`](SCHEDULE.md) — calendário e horários do torneio.
+- [`VALVE.md`](VALVE.md) — requisitos da Valve e considerações relativas ao VRS.
 
-## Organizer
+## Organização
 
-The tournament is organized by the Tavares Christmas Cup 2026 organizing team (“the Organizer”). Official contact details and registration/payment instructions will be provided through the tournament's official registration and communication channels.
+O torneio é organizado pela equipa responsável pela Tavares Christmas Cup 2026 («Organização»). Os contactos oficiais e as instruções de inscrição e pagamento serão disponibilizados através dos canais oficiais de inscrição e comunicação do torneio.
 
-## Important notice
+## Nota importante
 
-The Organizer may clarify or update operational details when necessary. Any material change will be communicated to all registered teams. The latest published version of the official documents will apply.
+A Organização poderá esclarecer ou atualizar detalhes operacionais sempre que necessário. Qualquer alteração relevante será comunicada a todas as equipas inscritas. Será aplicada a versão mais recente dos documentos oficiais publicados.
