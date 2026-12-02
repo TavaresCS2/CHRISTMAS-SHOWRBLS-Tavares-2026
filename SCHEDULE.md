@@ -1,4 +1,4 @@
-# Tavares Christmas Cup 2026 — Calendário
+# XMAS SHOWRBLS x Tavares — Calendário
 
 **Fuso horário: GMT (UTC+0) — Portugal continental nas datas do evento**
 
