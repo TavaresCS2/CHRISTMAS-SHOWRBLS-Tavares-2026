@@ -1,84 +1,63 @@
-# Tavares Christmas Cup 2026 — Requisitos da Valve
+# Tavares Christmas Cup 2026 — Valve e VRS
 
-Este documento regista a abordagem prevista pela Organização relativamente aos requisitos da Valve aplicáveis à Tavares Christmas Cup 2026.
+Este documento resume as precauções da Organização relativamente às regras da Valve e ao sistema Valve Regional Standings (VRS).
 
-**Importante:** Este documento não significa que o Torneio tenha sido aprovado, reconhecido ou confirmado como elegível para o VRS pela Valve. Qualquer estatuto ou elegibilidade VRS depende das regras da Valve em vigor, das características do evento, das submissões exigidas e da avaliação da própria Valve.
+**Aviso:** este ficheiro não constitui aprovação da Valve, certificação VRS, nem garantia de que o evento será elegível para atribuição de pontos ou impacto em rankings.
 
 ## 1. Dados do evento
 
-- Evento: Tavares Christmas Cup 2026
-- Jogo: Counter-Strike 2
-- Datas: 20 a 23 de dezembro de 2026
-- Fases online: 20 a 22 de dezembro de 2026
-- Grande Final LAN: 23 de dezembro de 2026
-- Local: EXSAD Gaming Lounge, Barcelos, Portugal
-- Número máximo de equipas: 24
-- Mínimo de equipas necessário: 16
-- Taxa de inscrição: 50 € por equipa
+- **Evento:** Tavares Christmas Cup 2026
+- **Jogo:** Counter-Strike 2
+- **Datas:** 20 a 23 de dezembro de 2026
+- **Fase online:** 20 a 22 de dezembro de 2026
+- **Grande Final LAN:** 23 de dezembro de 2026
+- **Local da final:** EXSAD Gaming Lounge, Barcelos, Portugal
+- **Equipas:** mínimo de 16; máximo de 24
+- **Inscrição:** 50 € por equipa
 
-## 2. Responsabilidades da Organização
+## 2. Elegibilidade VRS
 
-A Organização é responsável por consultar os atuais Requisitos de Operação de Torneios da Valve (Tournament Operating Requirements) e quaisquer outras regras aplicáveis antes de apresentar ou organizar o evento como um torneio com estatuto de classificação VRS.
+2.1. A Organização deverá consultar os Tournament Operating Requirements e as restantes regras oficiais da Valve em vigor antes de apresentar o evento como VRS-aligned, VRS-ranked ou elegível para pontos.
 
-A Organização deverá:
-- analisar os requisitos em vigor aplicáveis às datas, formato, prémios e localização do evento;
-- determinar se é necessária alguma notificação, candidatura, aprovação ou comunicação prévia;
-- fornecer informações corretas sobre o evento, participantes, jogos e resultados, sempre que exigido;
-- garantir que qualquer declaração pública sobre elegibilidade VRS ou impacto nos rankings é correta e devidamente fundamentada;
-- comunicar prontamente às equipas qualquer questão relevante de elegibilidade ou conformidade.
+2.2. A participação no Torneio não garante pontos VRS, alteração da posição de uma equipa ou reconhecimento do evento pela Valve.
 
-## 3. VRS e declarações relativas aos rankings
+2.3. O formato híbrido — fases online e Grande Final LAN — deverá ser avaliado face aos requisitos aplicáveis. A Organização não deverá presumir que a final presencial torna automaticamente o evento elegível.
 
-3.1. O Torneio não poderá ser anunciado como classificado pelo VRS, alinhado com o VRS ou como tendo impacto garantido nos rankings da Valve, salvo se a Organização tiver confirmado que o evento cumpre os requisitos aplicáveis e obtido qualquer confirmação necessária.
+2.4. Qualquer comunicação pública sobre VRS deverá corresponder ao estatuto efetivamente confirmado. Até existir confirmação, o evento não será anunciado como tendo impacto garantido nos rankings.
 
-3.2. A participação não garante que uma equipa receba pontos VRS ou que o evento tenha impacto em qualquer ranking.
+## 3. Registo e dados competitivos
 
-3.3. A Organização publicará uma atualização caso o estatuto VRS do evento seja confirmado ou caso os requisitos da Valve afetem o formato do Torneio.
-
-3.4. A classificação utilizada para distribuir as equipas neste Torneio é uma decisão da Organização e não estabelece, por si só, a elegibilidade VRS.
-
-## 4. Elegibilidade e registos das equipas
-
-A Organização recolherá e manterá dados corretos sobre as equipas e os jogadores inscritos, necessários à administração do Torneio e ao cumprimento de quaisquer requisitos aplicáveis da Valve.
-
-As equipas são responsáveis por:
-- fornecer informações corretas sobre a equipa e os jogadores;
-- garantir que todos os jogadores participantes são elegíveis ao abrigo das regras aplicáveis ao evento;
-- informar a Organização sobre alterações à composição da equipa antes da participação de qualquer novo jogador;
-- utilizar a mesma composição elegível durante as fases relevantes, sem prejuízo das substituições aprovadas e das regras aplicáveis.
-
-Qualquer restrição regional ou de nacionalidade será expressamente publicada caso seja exigida pelas regras aplicáveis da Valve. O presente documento não cria qualquer restrição regional.
-
-## 5. Integridade competitiva e registos dos jogos
-
-A Organização manterá registos razoáveis dos seguintes elementos:
+A Organização deverá manter registos exatos e atualizados, incluindo:
+- identidade do evento, datas, local e formato;
 - equipas e jogadores inscritos;
-- distribuição dos grupos e classificação inicial;
-- calendários e resultados dos jogos;
-- faltas de comparência, desistências e decisões disciplinares;
-- resultados dos playoffs e classificação final.
+- composição dos rosters e alterações aprovadas;
+- grupos, seeds, calendário e resultados;
+- desistências, FF, desqualificações e decisões disciplinares;
+- demos, logs e outros registos técnicos, quando disponíveis e exigidos.
 
-Sempre que seja exigido e tecnicamente possível, a Organização conservará demos dos jogos, registos dos servidores e outras provas relevantes para a integridade competitiva.
+As equipas deverão fornecer dados corretos e informar a Organização de qualquer alteração relevante ao roster.
 
-## 6. Resumo do formato do torneio
+## 4. Regras regionais e composição das equipas
 
-- Fase de grupos: Todos contra Todos (Round Robin), BO1.
-- Playoffs: quadro de eliminação simples com oito equipas.
-- Quartos de Final e Meias-Finais: BO3, online.
-- Grande Final: BO3, LAN na EXSAD Gaming Lounge, Barcelos.
+A elegibilidade regional dos jogadores e equipas será determinada pelas regras da Valve aplicáveis ao evento, caso o Torneio venha a procurar reconhecimento VRS. Este documento não cria uma restrição regional própria. A Organização publicará quaisquer limitações aplicáveis antes da abertura das inscrições.
 
-O formato e o calendário poderão ser ajustados apenas quando tal for necessário por motivos operacionais ou para cumprir requisitos aplicáveis. As alterações relevantes serão comunicadas às equipas.
+## 5. Seeding
 
-## 7. Recursos oficiais da Valve
+O método de seeding será publicado pela Organização antes do sorteio dos grupos. A utilização de VRS, rankings externos ou outros indicadores para ordenar equipas não significa, por si só, que o evento seja elegível para VRS. A data de referência e os critérios concretos terão de ser anunciados antecipadamente, caso sejam utilizados.
 
-A Organização deverá consultar a documentação oficial mais recente da Valve antes da publicação definitiva e antes da realização do evento:
+## 6. Integridade competitiva
 
-- [Site oficial de Counter-Strike](https://www.counter-strike.net/)
-- [Acordo de Subscrição Steam](https://store.steampowered.com/subscriber_agreement/)
-- [Documentação oficial da Valve / Counter-Strike](https://www.counter-strike.net/)
+A Organização procurará preservar registos de resultados, demos e informação técnica suficiente para analisar ocorrências e cumprir eventuais obrigações aplicáveis. As equipas deverão cooperar com pedidos legítimos de informação e investigação.
 
-A Organização deverá confirmar diretamente junto da Valve os atuais Requisitos de Operação de Torneios e qualquer processo de submissão aplicável. Este repositório não substitui a documentação oficial da Valve.
+## 7. Recursos oficiais
 
-## 8. Aviso legal
+A Organização deverá consultar sempre a documentação oficial mais recente, incluindo:
 
-Este ficheiro constitui um resumo interno de conformidade para a Tavares Christmas Cup 2026. Não constitui aconselhamento jurídico nem representa uma aprovação da Valve, certificação VRS ou garantia de atribuição de pontos para qualquer ranking. Em caso de conflito entre qualquer disposição deste documento e os requisitos atuais da Valve, prevalecem os requisitos aplicáveis da Valve.
+- [Counter-Strike — site oficial](https://www.counter-strike.net/)
+- [Steam Subscriber Agreement](https://store.steampowered.com/subscriber_agreement/)
+
+As regras e requisitos oficiais da Valve prevalecem sobre qualquer resumo deste repositório, na medida em que sejam aplicáveis.
+
+## 8. Aviso final
+
+A Tavares Christmas Cup 2026 é um evento independente. Este documento é um resumo interno de conformidade, não constitui aconselhamento jurídico e não representa qualquer aprovação, parceria ou certificação da Valve. A Organização atualizará este ficheiro caso sejam confirmados requisitos específicos aplicáveis ao evento.
