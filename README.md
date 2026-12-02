@@ -15,7 +15,7 @@
 
 ## Apresentação
 
-A Tavares Christmas Cup 2026 é uma competição de Counter-Strike 2 organizada de forma independente. A fase de grupos e os playoffs decorrem online; a competição termina com uma Grande Final presencial na EXSAD Gaming Lounge, em Barcelos.
+XMAS SHOWRBLS x Tavares 2026 é uma competição de Counter-Strike 2 organizada de forma independente. A fase de grupos e os playoffs decorrem online; a competição termina com uma Grande Final presencial na EXSAD Gaming Lounge, em Barcelos.
 
 O torneio só será realizado se existirem pelo menos 16 equipas com inscrição validada e pagamento confirmado até ao prazo anunciado. A capacidade máxima é de 24 equipas. Se o mínimo não for atingido, a Organização cancelará o evento e devolverá integralmente as taxas de inscrição recebidas.
 
@@ -58,7 +58,7 @@ Todos os horários serão publicados em **GMT (UTC+0)**. O calendário detalhado
 
 ## Referência regulamentar
 
-A estrutura de regras competitivas foi preparada tendo como referência pública o regulamento da Roman Imperium Cup X, com adaptações à dimensão, ao formato online e à final LAN deste evento. A Tavares Christmas Cup é um torneio independente.
+A estrutura de regras competitivas foi preparada tendo como referência pública o regulamento, com adaptações à dimensão, ao formato online e à final LAN deste evento. A XMAS SHOWRBLS x Tavares é um torneio independente.
 
 ## Organização e comunicações
 
