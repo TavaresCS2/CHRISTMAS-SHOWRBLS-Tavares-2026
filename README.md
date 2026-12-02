@@ -1,4 +1,4 @@
-# Tavares Christmas Cup 2026
+# XMAS SHOWRBLS x Tavares
 
 **Counter-Strike 2 | Fase de Grupos e Playoffs Online | Grande Final LAN**
 
