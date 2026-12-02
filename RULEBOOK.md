@@ -2,7 +2,7 @@
 
 **Counter-Strike 2 | 20 a 23 de dezembro de 2026**
 
-O presente regulamento estabelece as condições de participação na Tavares Christmas Cup 2026 («Torneio»). A inscrição, o pagamento ou a participação num jogo implica a aceitação destas regras por parte da equipa e de todos os seus elementos.
+O presente regulamento estabelece as condições de participação na XMAS SHOWRBLS x Tavares 2026 («Torneio»). A inscrição, o pagamento ou a participação num jogo implica a aceitação destas regras por parte da equipa e de todos os seus elementos.
 
 ## 1. Disposições gerais
 
