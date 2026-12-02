@@ -1,78 +1,59 @@
 # Tavares Christmas Cup 2026 — Calendário
 
-**Todos os horários seguem a Hora da Europa Central (CET, UTC+1).**
+**Fuso horário: GMT (UTC+0) — Portugal continental nas datas do evento**
 
-O Torneio decorre de 20 a 23 de dezembro de 2026. Todos os jogos dos dias 20, 21 e 22 de dezembro serão disputados online. A Grande Final, no dia 23 de dezembro, será disputada na EXSAD Gaming Lounge, em Barcelos, Portugal.
+O calendário abaixo é uma estrutura operacional proposta. Os horários definitivos, os emparelhamentos e os servidores serão publicados após o fecho das inscrições e o sorteio dos grupos.
 
-> Os horários abaixo constituem uma estrutura de planeamento. Os emparelhamentos e as horas exatas serão confirmados após a definição do número final de equipas pagas, o sorteio dos grupos, a disponibilidade dos servidores e os preparativos de transmissão.
-
-## Resumo do evento
+## Resumo
 
 | Data | Fase | Formato | Local |
 |---|---|---|---|
-| Domingo, 20 de dezembro | Fase de Grupos — Dia 1 | Todos contra Todos BO1 | Online |
-| Segunda-feira, 21 de dezembro | Fase de Grupos — Dia 2 / conclusão | Todos contra Todos BO1 | Online |
+| Domingo, 20 de dezembro | Fase de Grupos — Dia 1 | Round Robin BO1 | Online |
+| Segunda-feira, 21 de dezembro | Playoffs | Dia 1 | Rondas Iniciantes| Online |
 | Terça-feira, 22 de dezembro | Quartos de Final e Meias-Finais | BO3 | Online |
-| Quarta-feira, 23 de dezembro | Grande Final | BO3 | EXSAD Gaming Lounge, Barcelos |
+| Quarta-feira, 23 de dezembro | Grande Final | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
 
 ## Domingo — 20 de dezembro de 2026
 
 **Fase de Grupos — Dia 1 (Online)**
 
-- Abertura da acreditação das equipas e verificação dos servidores: horário a anunciar.
-- Os jogos da fase de grupos começam após a acreditação oficial.
-- Todos os jogos da fase de grupos são disputados em BO1, no formato Todos contra Todos.
-- Os emparelhamentos e os dados dos servidores serão publicados após o sorteio dos grupos.
+- 09:00 — Abertura do check-in e confirmação de disponibilidade.
+- 09:30 — Verificação de servidores e briefing de capitães.
+- 10:00 — Início previsto dos primeiros jogos.
+- Restantes rondas — de acordo com o calendário individual de cada grupo.
 
-Janelas horárias previstas (GMT):
-- 10:00
-- 11:15
-- 12:30
-- 14:00
-- 15:15
-- 16:30
-- 18:00
-- 19:15
-- 20:30
+Janelas indicativas para jogos BO1: 10:00, 11:15, 12:30, 14:00, 15:15, 16:30, 18:00, 19:15 e 20:30.
 
-A Organização poderá realizar jogos em simultâneo, utilizando vários servidores aprovados. Estes horários são indicativos e não representam marcações de jogos definitivas.
+A Organização poderá realizar jogos em simultâneo em servidores diferentes. As janelas não representam que todas as equipas jogarão em cada horário.
 
 ## Segunda-feira — 21 de dezembro de 2026
 
 **Fase de Grupos — Dia 2 / Conclusão (Online)**
 
-- Realização dos jogos restantes do formato Todos contra Todos.
-- Conclusão de todas as classificações dos grupos.
-- Verificação dos resultados e aplicação dos critérios de desempate.
-- Divulgação das oito equipas qualificadas e do quadro de playoffs.
+- 09:30 — Check-in das equipas com jogos agendados.
+- 10:00 — Retoma dos jogos da fase de grupos.
+- Durante o dia — Conclusão dos jogos, validação dos resultados e resolução de empates.
+- Após a conclusão — Publicação da classificação final e das oito equipas apuradas.
 
-Janelas horárias previstas (CET):
-- 10:00
-- 11:15
-- 12:30
-- 14:00
-- 15:15
-- 16:30
-- 18:00
-- 19:15
-- 20:30
-
-O calendário definitivo dependerá do número de equipas confirmadas e da dimensão dos grupos.
+Janelas indicativas: 10:00, 11:15, 12:30, 14:00, 15:15, 16:30, 18:00, 19:15 e 20:30.
 
 ## Terça-feira — 22 de dezembro de 2026
 
 **Playoffs — Quartos de Final e Meias-Finais (Online)**
 
-| Jogo | Formato | Hora prevista |
-|---|---|---|
-| Quarto de Final 1 | BO3 | 10:00 |
-| Quarto de Final 2 | BO3 | 13:00 |
-| Quarto de Final 3 | BO3 | 16:00 |
-| Quarto de Final 4 | BO3 | 19:00 |
-| Meia-Final 1 | BO3 | A confirmar |
-| Meia-Final 2 | BO3 | A confirmar |
+A proposta de execução utiliza dois servidores para permitir que os quartos de final decorram em paralelo. A disponibilidade de servidores, árbitros e transmissão terá de ser confirmada antes da publicação do calendário definitivo.
 
-A Organização poderá ajustar a ordem ou as horas de início para garantir períodos de descanso adequados entre jogos. O calendário definitivo das meias-finais será publicado juntamente com o quadro de playoffs. Se não for possível concluir os quartos de final nas janelas previstas, a Organização comunicará um calendário ajustado.
+| Janela | Jogo | Formato | Hora prevista |
+|---|---|---|---|
+| 1 | Quarto de Final 1 | BO3 | 10:00 |
+| 1 | Quarto de Final 2 | BO3 | 10:00 |
+| 2 | Quarto de Final 3 | BO3 | 14:00 |
+| 2 | Quarto de Final 4 | BO3 | 14:00 |
+| 3 | Meia-Final 1 | BO3 | 18:00 |
+| 3 | Meia-Final 2 | BO3 | 18:00 |
+| 4 | Grande-Final  | BO3 | 15:00 |
+
+Se não houver capacidade para jogos simultâneos, a Organização terá de rever as horas ou o calendário antes do início dos playoffs. As meias-finais só começarão depois de concluídos os quartos de final correspondentes e de ser assegurado um período razoável de descanso.
 
 ## Quarta-feira — 23 de dezembro de 2026
 
@@ -81,24 +62,22 @@ A Organização poderá ajustar a ordem ou as horas de início para garantir per
 | Atividade | Horário |
 |---|---|
 | Chegada e acreditação dos finalistas | A confirmar |
-| Verificação de equipamento e servidor | A confirmar |
-| Reunião informativa com os jogadores | A confirmar |
-| Grande Final (BO3) | A confirmar |
-| Entrega do troféu e conteúdos multimédia | Após o jogo |
+| Verificação de equipamento e teste de servidor | A confirmar |
+| Briefing técnico e competitivo | A confirmar |
+| Grande Final BO3 | A confirmar |
+| Cerimónia e entrega do troféu | Após o jogo |
 
-**Local:** EXSAD Gaming Lounge, Barcelos, Portugal.
+A Organização comunicará diretamente aos finalistas a hora obrigatória de chegada, a lista de equipamento, as regras de acesso ao recinto e a hora de início da final.
 
-A Organização comunicará diretamente aos finalistas a hora exata de chegada, os detalhes de acesso ao recinto, a hora de início do jogo e os requisitos de equipamento.
+## Regras de presença e pontualidade
 
-## Regras relativas ao calendário
+1. As equipas deverão estar disponíveis pelo menos 60 minutos antes da hora marcada, salvo instrução diferente.
+2. Aplica-se uma tolerância de 15 minutos após a hora oficial de início. O incumprimento poderá resultar em FF.
+3. Um jogo só poderá começar mais cedo se ambas as equipas estiverem prontas e o administrador autorizar.
+4. A Organização poderá utilizar um calendário progressivo, mas deverá avisar ambas as equipas antes de antecipar um jogo.
+5. Problemas técnicos deverão ser comunicados imediatamente ao administrador responsável.
+6. As equipas finalistas deverão cumprir os horários de chegada e acreditação específicos da LAN, mesmo que sejam anteriores à hora da Grande Final.
 
-1. As equipas deverão estar prontas pelo menos 30 minutos antes da hora marcada, salvo indicação diferente.
-2. Aplica-se um período de tolerância de 15 minutos após a hora oficial de início.
-3. Os jogos só poderão começar mais cedo se ambas as equipas estiverem prontas e o administrador do jogo autorizar.
-4. A Organização poderá atrasar ou reagendar um jogo devido a problemas técnicos, necessidades de transmissão ou motivos operacionais.
-5. As equipas deverão cumprir as instruções relativas às salas de jogo e aos servidores oficiais.
-6. Todas as alterações ao calendário serão comunicadas através dos canais oficiais do Torneio.
+## Publicação do calendário definitivo
 
-## Calendário definitivo
-
-O calendário final, incluindo a distribuição dos grupos, os identificadores dos jogos, os dados dos servidores e os emparelhamentos dos playoffs, será acrescentado aqui após o encerramento das inscrições e a realização do sorteio.
+O calendário final incluirá grupos, emparelhamentos, identificadores dos jogos, horários, servidores e instruções de check-in. Será publicado nos canais oficiais após o encerramento das inscrições e a validação do número de equipas.
