@@ -1,4 +1,4 @@
-# Tavares Christmas Cup 2026 — Valve e VRS
+# XMAS SHOWRBLS x Tavares — Valve e VRS
 
 Este documento resume as precauções da Organização relativamente às regras da Valve e ao sistema Valve Regional Standings (VRS).
 
