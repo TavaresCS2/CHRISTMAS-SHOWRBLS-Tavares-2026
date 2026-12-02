@@ -24,7 +24,7 @@ O Torneio decorre de 20 a 23 de dezembro de 2026. Todos os jogos dos dias 20, 21
 - Todos os jogos da fase de grupos são disputados em BO1, no formato Todos contra Todos.
 - Os emparelhamentos e os dados dos servidores serão publicados após o sorteio dos grupos.
 
-Janelas horárias previstas (CET):
+Janelas horárias previstas (GMT):
 - 10:00
 - 11:15
 - 12:30
