@@ -1,4 +1,4 @@
-# Tavares Christmas Cup 2026 — Regulamento Oficial
+# XMAS SHOWRBLS x Tavares — Regulamento Oficial
 
 **Counter-Strike 2 | 20 a 23 de dezembro de 2026**
 
