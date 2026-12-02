@@ -58,7 +58,7 @@ Todos os horários serão publicados em **GMT (UTC+0)**. O calendário detalhado
 
 ## Referência regulamentar
 
-A estrutura de regras competitivas foi preparada tendo como referência pública o regulamento da Roman Imperium Cup X, com adaptações à dimensão, ao formato online e à final LAN deste evento. A Tavares Christmas Cup é um torneio independente; não é organizada, patrocinada nem certificada pela Roman Imperium Cup ou pelas entidades associadas a esse evento.
+A estrutura de regras competitivas foi preparada tendo como referência pública o regulamento da Roman Imperium Cup X, com adaptações à dimensão, ao formato online e à final LAN deste evento. A Tavares Christmas Cup é um torneio independente.
 
 ## Organização e comunicações
 
