@@ -45,7 +45,7 @@ A inscrição tem o custo de **50 € por equipa**. A participação só fica co
 | Data | Fase | Local |
 |---|---|---|
 | 20 de dezembro de 2026 | Fase de Grupos — Dia 1 | Online |
-| 21 de dezembro de 2026 | Fase de Grupos — Dia 2 / conclusão | Online |
+| 21 de dezembro de 2026 | Playoffs | Rondas Iniciantes | Online|
 | 22 de dezembro de 2026 | Quartos de Final e Meias-Finais | Online |
 | 23 de dezembro de 2026 | Grande Final BO3 | EXSAD Gaming Lounge, Barcelos |
 
