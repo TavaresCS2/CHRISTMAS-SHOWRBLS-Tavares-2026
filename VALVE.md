@@ -6,7 +6,7 @@ Este documento resume as precauções da Organização relativamente às regras 
 
 ## 1. Dados do evento
 
-- **Evento:** Tavares Christmas Cup 2026
+- **Evento:** XMAS SHOWRBLS x Tavares 2026
 - **Jogo:** Counter-Strike 2
 - **Datas:** 20 a 23 de dezembro de 2026
 - **Fase online:** 20 a 22 de dezembro de 2026
@@ -60,4 +60,4 @@ As regras e requisitos oficiais da Valve prevalecem sobre qualquer resumo deste 
 
 ## 8. Aviso final
 
-A Tavares Christmas Cup 2026 é um evento independente. Este documento é um resumo interno de conformidade, não constitui aconselhamento jurídico e não representa qualquer aprovação, parceria ou certificação da Valve. A Organização atualizará este ficheiro caso sejam confirmados requisitos específicos aplicáveis ao evento.
+A XMAS SHOWRBLS x Tavares 2026 é um evento independente. Este documento é um resumo interno de conformidade, não constitui aconselhamento jurídico e não representa qualquer aprovação, parceria ou certificação da Valve. A Organização atualizará este ficheiro caso sejam confirmados requisitos específicos aplicáveis ao evento.
