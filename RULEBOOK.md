@@ -1,8 +1,8 @@
-# XMAS SHOWRBLS x Tavares — Regulamento Oficial
+# SHOWRBLS x Tavares — Regulamento Oficial
 
 **Counter-Strike 2 | 7 a 10 de janeiro de 2027**
 
-O presente regulamento estabelece as condições de participação na XMAS SHOWRBLS x Tavares 2026 («Torneio»). A inscrição, o pagamento ou a participação num jogo implica a aceitação destas regras por parte da equipa e de todos os seus elementos.
+O presente regulamento estabelece as condições de participação na SHOWRBLS x Tavares («Torneio»). A inscrição, o pagamento ou a participação num jogo implica a aceitação destas regras por parte da equipa e de todos os seus elementos.
 
 ## 1. Disposições gerais
 
@@ -275,6 +275,6 @@ O mapa restante será o decisivo. A knife round será utilizada para determinar 
 
 ## 17. Nota de independência e conformidade
 
-17.1. A Tavares Christmas Cup 2026 é um evento independente assim como todos os membros de staff que fazem parte nao representam quaisquer organizaçao na realizaçao do mesmo. Esta Competiçao segue as Regras do TOR mas nao significa que será VRS sem a confirmaçao da HLTV.
+17.1. A SHOWRBLS x Tavares é um evento independente assim como todos os membros de staff que fazem parte nao representam quaisquer organizaçao na realizaçao do mesmo. Esta Competiçao segue as Regras do TOR mas nao significa que será VRS sem a confirmaçao da HLTV.
 
 17.2. Qualquer referência à Valve ou ao VRS é meramente informativa, salvo confirmação formal e específica da elegibilidade do evento. Consultar também `VALVE.md`.

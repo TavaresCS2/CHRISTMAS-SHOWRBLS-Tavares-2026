@@ -1,4 +1,4 @@
-# XMAS SHOWRBLS x Tavares — Calendário
+# SHOWRBLS x Tavares — Calendário
 
 **Fuso horário: GMT (UTC+0) — Portugal continental nas datas do evento**
 

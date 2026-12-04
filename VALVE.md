@@ -1,4 +1,4 @@
-# XMAS SHOWRBLS x Tavares — Valve e VRS
+# SHOWRBLS x Tavares — Valve e VRS
 
 Este documento resume as precauções da Organização relativamente às regras da Valve e ao sistema Valve Regional Standings (VRS).
 
@@ -6,7 +6,7 @@ Este documento resume as precauções da Organização relativamente às regras 
 
 ## 1. Dados do evento
 
-- **Evento:** XMAS SHOWRBLS x Tavares 2026
+- **Evento:** SHOWRBLS x Tavares
 - **Jogo:** Counter-Strike 2
 - **Datas:** 7 a 10 de janeiro de 2027
 - **Fase online:** 7 a 9 de janeiro de 2027
@@ -60,4 +60,4 @@ As regras e requisitos oficiais da Valve prevalecem sobre qualquer resumo deste 
 
 ## 8. Aviso final
 
-A XMAS SHOWRBLS x Tavares 2026 é um evento independente. Este documento é um resumo interno de conformidade, não constitui aconselhamento jurídico e não representa qualquer aprovação, parceria ou certificação da Valve. A Organização atualizará este ficheiro caso sejam confirmados requisitos específicos aplicáveis ao evento.
+A SHOWRBLS x Tavares é um evento independente. Este documento é um resumo interno de conformidade, não constitui aconselhamento jurídico e não representa qualquer aprovação, parceria ou certificação da Valve. A Organização atualizará este ficheiro caso sejam confirmados requisitos específicos aplicáveis ao evento.
