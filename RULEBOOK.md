@@ -1,6 +1,6 @@
 # XMAS SHOWRBLS x Tavares — Regulamento Oficial
 
-**Counter-Strike 2 | 20 a 23 de dezembro de 2026**
+**Counter-Strike 2 | 7 a 10 de janeiro de 2027**
 
 O presente regulamento estabelece as condições de participação na XMAS SHOWRBLS x Tavares 2026 («Torneio»). A inscrição, o pagamento ou a participação num jogo implica a aceitação destas regras por parte da equipa e de todos os seus elementos.
 
@@ -8,7 +8,7 @@ O presente regulamento estabelece as condições de participação na XMAS SHOWR
 
 1.1. O Torneio é uma competição de Counter-Strike 2, com fase de grupos e playoffs online e Grande Final presencial (LAN).
 
-1.2. A fase de grupos decorre nos dias 20 e 21 de dezembro de 2026. Os quartos de final e as meias-finais decorrem online a 22 de dezembro. A Grande Final LAN realiza-se a 23 de dezembro de 2026 na EXSAD Gaming Lounge, Barcelos, Portugal.
+1.2. A fase de grupos decorre nos dias 7 e 8 de janeiro de 2027. Os quartos de final e as meias-finais decorrem online a 9 de janeiro de 2027. A Grande Final LAN realiza-se a 10 de janeiro de 2027 na EXSAD Gaming Lounge, Barcelos, Portugal.
 
 1.3. O Torneio terá um mínimo de 16 e um máximo de 24 equipas confirmadas. Se o mínimo não for atingido até ao prazo de encerramento das inscrições, a Organização cancelará o evento e reembolsará integralmente as taxas recebidas.
 
@@ -98,7 +98,7 @@ No formato de 24 equipas, os seis grupos têm quatro equipas, pelo que a compara
 
 4.5.1. Os playoffs terão oito equipas e serão disputados em eliminação simples.
 
-4.5.2. Os quartos de final e as meias-finais serão BO3 e decorrerão online a 22 de dezembro de 2026. A Grande Final será BO3 e decorrerá presencialmente a 23 de dezembro de 2026.
+4.5.2. Os quartos de final e as meias-finais serão BO3 e decorrerão online a 9 de janeiro de 2027. A Grande Final será BO3 e decorrerá presencialmente a 10 de janeiro de 2027.
 
 4.5.3. O emparelhamento será publicado pela Administração após a conclusão e validação da fase de grupos. A Organização procurará evitar que equipas do mesmo grupo se defrontem nos quartos de final, sempre que o formato e as classificações o permitam.
 
@@ -217,7 +217,7 @@ O mapa restante será o decisivo. A knife round será utilizada para determinar 
 
 ## 12. Grande Final LAN — EXSAD Gaming Lounge
 
-12.1. A Grande Final será disputada presencialmente na EXSAD Gaming Lounge, Barcelos, Portugal, a 23 de dezembro de 2026.
+12.1. A Grande Final será disputada presencialmente na EXSAD Gaming Lounge, Barcelos, Portugal, a 10 de janeiro de 2027.
 
 12.2. Os finalistas deverão cumprir os horários de chegada, acreditação, teste de equipamento e briefing comunicados pela Organização. A hora de chegada poderá ser substancialmente anterior à hora de início da final.
 

@@ -8,9 +8,9 @@ Este documento resume as precauções da Organização relativamente às regras 
 
 - **Evento:** XMAS SHOWRBLS x Tavares 2026
 - **Jogo:** Counter-Strike 2
-- **Datas:** 20 a 23 de dezembro de 2026
-- **Fase online:** 20 a 22 de dezembro de 2026
-- **Grande Final LAN:** 23 de dezembro de 2026
+- **Datas:** 7 a 10 de janeiro de 2027
+- **Fase online:** 7 a 9 de janeiro de 2027
+- **Grande Final LAN:** 10 de janeiro de 2027
 - **Local da final:** EXSAD Gaming Lounge, Barcelos, Portugal
 - **Equipas:** mínimo de 16; máximo de 24
 - **Inscrição:** 50 € por equipa

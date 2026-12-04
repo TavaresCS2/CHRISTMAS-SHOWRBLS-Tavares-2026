@@ -8,12 +8,12 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 
 | Data | Fase | Formato | Local |
 |---|---|---|---|
-| Domingo, 20 de dezembro | Fase de Grupos — Dia 1 | Round Robin BO1 | Online |
-| Segunda-feira, 21 de dezembro | Playoffs | Dia 1 | Rondas Iniciantes| Online |
-| Terça-feira, 22 de dezembro | Quartos de Final e Meias-Finais | BO3 | Online |
-| Quarta-feira, 23 de dezembro | Grande Final | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
+| Quinta-feira, 7 de janeiro | Fase de Grupos — Dia 1 | Round Robin BO1 | Online |
+| Sexta-feira, 8 de janeiro | Playoffs | Dia 1 | Rondas Iniciantes| Online |
+| Sábado, 9 de janeiro | Quartos de Final e Meias-Finais | BO3 | Online |
+| Domingo, 10 de janeiro | Grande Final | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
 
-## Domingo — 20 de dezembro de 2026
+## Quinta-feira — 7 de janeiro de 2027
 
 **Fase de Grupos — Dia 1 (Online)**
 
@@ -26,7 +26,7 @@ Janelas indicativas para jogos BO1: 10:00, 11:15, 12:30, 14:00, 15:15, 16:30, 18
 
 A Organização poderá realizar jogos em simultâneo em servidores diferentes. As janelas não representam que todas as equipas jogarão em cada horário.
 
-## Segunda-feira — 21 de dezembro de 2026
+## Sexta-feira — 8 de janeiro de 2027
 
 **Fase de Grupos — Dia 2 / Conclusão (Online)**
 
@@ -37,7 +37,7 @@ A Organização poderá realizar jogos em simultâneo em servidores diferentes. 
 
 Janelas indicativas: 10:00, 11:15, 12:30, 14:00, 15:15, 16:30, 18:00, 19:15 e 20:30.
 
-## Terça-feira — 22 de dezembro de 2026
+## Sábado — 9 de janeiro de 2027
 
 **Playoffs — Quartos de Final e Meias-Finais (Online)**
 
@@ -55,7 +55,7 @@ A proposta de execução utiliza dois servidores para permitir que os quartos de
 
 Se não houver capacidade para jogos simultâneos, a Organização terá de rever as horas ou o calendário antes do início dos playoffs. As meias-finais só começarão depois de concluídos os quartos de final correspondentes e de ser assegurado um período razoável de descanso.
 
-## Quarta-feira — 23 de dezembro de 2026
+## Domingo — 10 de janeiro de 2027
 
 **Grande Final LAN — EXSAD Gaming Lounge, Barcelos, Portugal**
 
