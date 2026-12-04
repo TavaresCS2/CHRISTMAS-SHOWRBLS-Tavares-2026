@@ -43,8 +43,8 @@ A inscrição custa **50 € por equipa**. A vaga só fica confirmada depois de 
 
 | Data | Fase | Local |
 |---|---|---|
-| 7 de janeiro de 2027 | Fase de Grupos — Dia 1 | Online |
-| 8 de janeiro de 2027 | Playoffs Rondas Iniciais | Online |
+| 7 de janeiro de 2027 | Fase de Grupos | Online |
+| 8 de janeiro de 2027 | Início dos Playoffs — Rondas Iniciais | Online |
 | 9 de janeiro de 2027 | Quartos de Final e Meias-Finais | Online |
 | 10 de janeiro de 2027 | Grande Final BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
 

@@ -8,19 +8,20 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 
 | Data | Fase | Formato | Local |
 |---|---|---|---|
-| Quinta-feira, 7 de janeiro | Fase de Grupos — Dia 1 | Round Robin BO1 | Online |
-| Sexta-feira, 8 de janeiro | Playoffs | Dia 1 | Rondas Iniciantes| Online |
+| Quinta-feira, 7 de janeiro | Fase de Grupos | Round Robin BO1 | Online |
+| Sexta-feira, 8 de janeiro | Início dos Playoffs — Rondas Iniciais | A confirmar | Online |
 | Sábado, 9 de janeiro | Quartos de Final e Meias-Finais | BO3 | Online |
 | Domingo, 10 de janeiro | Grande Final | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
 
 ## Quinta-feira — 7 de janeiro de 2027
 
-**Fase de Grupos — Dia 1 (Online)**
+**Fase de Grupos (Online)**
 
 - 09:00 — Abertura do check-in e confirmação de disponibilidade.
 - 09:30 — Verificação de servidores e briefing de capitães.
 - 10:00 — Início previsto dos primeiros jogos.
 - Restantes rondas — de acordo com o calendário individual de cada grupo.
+- Após a conclusão — Validação dos resultados, resolução de empates e publicação da classificação final e das oito equipas apuradas.
 
 Janelas indicativas para jogos BO1: 10:00, 11:15, 12:30, 14:00, 15:15, 16:30, 18:00, 19:15 e 20:30.
 
@@ -28,14 +29,11 @@ A Organização poderá realizar jogos em simultâneo em servidores diferentes. 
 
 ## Sexta-feira — 8 de janeiro de 2027
 
-**Fase de Grupos — Dia 2 / Conclusão (Online)**
+**Início dos Playoffs — Rondas Iniciais (Online)**
 
 - 09:30 — Check-in das equipas com jogos agendados.
-- 10:00 — Retoma dos jogos da fase de grupos.
-- Durante o dia — Conclusão dos jogos, validação dos resultados e resolução de empates.
-- Após a conclusão — Publicação da classificação final e das oito equipas apuradas.
-
-Janelas indicativas: 10:00, 11:15, 12:30, 14:00, 15:15, 16:30, 18:00, 19:15 e 20:30.
+- 10:00 — Início previsto dos jogos dos playoffs.
+- Emparelhamentos, formato e restantes horários — A confirmar.
 
 ## Sábado — 9 de janeiro de 2027
 

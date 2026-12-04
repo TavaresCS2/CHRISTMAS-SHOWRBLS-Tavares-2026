@@ -8,7 +8,7 @@ O presente regulamento estabelece as condições de participação na SHOWRBLS x
 
 1.1. O Torneio é uma competição de Counter-Strike 2, com fase de grupos e playoffs online e Grande Final presencial (LAN).
 
-1.2. A fase de grupos decorre nos dias 7 e 8 de janeiro de 2027. Os quartos de final e as meias-finais decorrem online a 9 de janeiro de 2027. A Grande Final LAN realiza-se a 10 de janeiro de 2027 na EXSAD Gaming Lounge, Barcelos, Portugal.
+1.2. A fase de grupos decorre no dia 7 de janeiro de 2027. Os playoffs começam a 8 de janeiro de 2027. Os quartos de final e as meias-finais decorrem online a 9 de janeiro de 2027. A Grande Final LAN realiza-se a 10 de janeiro de 2027 na EXSAD Gaming Lounge, Barcelos, Portugal.
 
 1.3. O Torneio terá um mínimo de 16 e um máximo de 24 equipas confirmadas. Se o mínimo não for atingido até ao prazo de encerramento das inscrições, a Organização cancelará o evento e reembolsará integralmente as taxas recebidas.
 
