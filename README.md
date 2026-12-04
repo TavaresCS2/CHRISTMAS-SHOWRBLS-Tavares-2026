@@ -2,9 +2,9 @@
 
 **Counter-Strike 2 | Fase de Grupos e Playoffs Online | Grande Final LAN**
 
-- **Datas:** 20 a 23 de dezembro de 2026
-- **Fase online:** 20 e 22 de dezembro de 2026
-- **Grande Final LAN:** 23 de dezembro de 2026
+- **Datas:** 7 a 10 de janeiro de 2027
+- **Fase online:** 7 a 9 de janeiro de 2027
+- **Grande Final LAN:** 10 de janeiro de 2027
 - **Local da final:** EXSAD Gaming Lounge, Barcelos, Portugal
 - **Capacidade:** 16 a 24 equipas confirmadas
 - **Taxa de inscrição:** 50 € por equipa
@@ -46,7 +46,7 @@ A inscrição custa **50 € por equipa**. A vaga só fica confirmada depois de 
 | 20 de dezembro de 2026 | Fase de Grupos — Dia 1 | Online |
 | 21 de dezembro de 2026 | Playoffs Rondas Iniciais | Online |
 | 22 de dezembro de 2026 | Quartos de Final e Meias-Finais | Online |
-| 23 de dezembro de 2026 | Grande Final BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
+| 10 de janeiro de 2027 | Grande Final BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
 
 Todos os horários serão publicados em **GMT (UTC+0)**. O calendário detalhado e as horas definitivas serão confirmados após o fecho das inscrições e a publicação dos grupos.
 
