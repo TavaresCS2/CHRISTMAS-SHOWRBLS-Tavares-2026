@@ -8,7 +8,7 @@ O presente regulamento estabelece as condições de participação na SHOWRBLS x
 
 1.1. O Torneio é uma competição de Counter-Strike 2, com fase de grupos e playoffs online e Grande Final presencial (LAN).
 
-1.2. A fase de grupos decorre no dia 7 de janeiro de 2027. Os playoffs começam a 8 de janeiro de 2027. Os quartos de final e as meias-finais decorrem online a 9 de janeiro de 2027. A Grande Final LAN realiza-se a 10 de janeiro de 2027 na EXSAD Gaming Lounge, Barcelos, Portugal.
+1.2. A fase de grupos decorre no dia 7 de janeiro de 2027. Os playoffs começam a 8 de janeiro de 2027 com os quartos de final, online. As meias-finais decorrem online a 9 de janeiro de 2027. A Grande Final LAN realiza-se a 10 de janeiro de 2027 na EXSAD Gaming Lounge, Barcelos, Portugal.
 
 1.3. O Torneio terá um mínimo de 16 e um máximo de 24 equipas confirmadas. Se o mínimo não for atingido até ao prazo de encerramento das inscrições, a Organização cancelará o evento e reembolsará integralmente as taxas recebidas.
 
@@ -98,7 +98,7 @@ No formato de 24 equipas, os seis grupos têm quatro equipas, pelo que a compara
 
 4.5.1. Os playoffs terão oito equipas e serão disputados em eliminação simples.
 
-4.5.2. Os quartos de final e as meias-finais serão BO3 e decorrerão online a 9 de janeiro de 2027. A Grande Final será BO3 e decorrerá presencialmente a 10 de janeiro de 2027.
+4.5.2. Os quartos de final serão BO3 e decorrerão online a 8 de janeiro de 2027. As meias-finais serão BO3 e decorrerão online a 9 de janeiro de 2027. A Grande Final será BO3 e decorrerá presencialmente a 10 de janeiro de 2027.
 
 4.5.3. O emparelhamento será publicado pela Administração após a conclusão e validação da fase de grupos. A Organização procurará evitar que equipas do mesmo grupo se defrontem nos quartos de final, sempre que o formato e as classificações o permitam.
 
@@ -112,7 +112,7 @@ No formato de 24 equipas, os seis grupos têm quatro equipas, pelo que a compara
 
 5.3. É concedido um período de tolerância de **15 minutos** após a hora oficial de início. Se a equipa não estiver em condições de começar no final desse período, poderá ser aplicada derrota por falta de comparência (FF).
 
-5.4. Num BO3, a falta de comparência a uma mapa poderá resultar na perda desse mapa. A Administração poderá conceder mais 15 minutos para a equipa entrar no servidor e iniciar o mapa seguinte, sem prejuízo de uma decisão diferente quando existam circunstâncias excecionais.
+5.4. Num BO3, a falta de comparência a um mapa poderá resultar na perda desse mapa. A Administração poderá conceder mais 15 minutos para a equipa entrar no servidor e iniciar o mapa seguinte, sem prejuízo de uma decisão diferente quando existam circunstâncias excecionais.
 
 5.5. Problemas técnicos deverão ser comunicados imediatamente ao administrador responsável. A Administração poderá suspender, atrasar ou reagendar um jogo para proteger a integridade competitiva.
 
@@ -275,6 +275,6 @@ O mapa restante será o decisivo. A knife round será utilizada para determinar 
 
 ## 17. Nota de independência e conformidade
 
-17.1. A SHOWRBLS x Tavares é um evento independente assim como todos os membros de staff que fazem parte nao representam quaisquer organizaçao na realizaçao do mesmo. Esta Competiçao segue as Regras do TOR mas nao significa que será VRS sem a confirmaçao da HLTV.
+17.1. A SHOWRBLS x Tavares é um evento independente assim como todos os membros de staff que dele fazem parte, que não representam qualquer organização na realização do mesmo. Esta competição segue as regras do TOR, mas isso não significa que será VRS sem a confirmação da HLTV.
 
 17.2. Qualquer referência à Valve ou ao VRS é meramente informativa, salvo confirmação formal e específica da elegibilidade do evento. Consultar também `VALVE.md`.

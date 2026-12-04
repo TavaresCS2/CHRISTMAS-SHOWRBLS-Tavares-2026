@@ -9,8 +9,8 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 | Data | Fase | Formato | Local |
 |---|---|---|---|
 | Quinta-feira, 7 de janeiro | Fase de Grupos | Round Robin BO1 | Online |
-| Sexta-feira, 8 de janeiro | Início dos Playoffs — Rondas Iniciais | A confirmar | Online |
-| Sábado, 9 de janeiro | Quartos de Final e Meias-Finais | BO3 | Online |
+| Sexta-feira, 8 de janeiro | Início dos Playoffs — Quartos de Final | BO3 | Online |
+| Sábado, 9 de janeiro | Meias-Finais | BO3 | Online |
 | Domingo, 10 de janeiro | Grande Final | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
 
 ## Quinta-feira — 7 de janeiro de 2027
@@ -29,15 +29,7 @@ A Organização poderá realizar jogos em simultâneo em servidores diferentes. 
 
 ## Sexta-feira — 8 de janeiro de 2027
 
-**Início dos Playoffs — Rondas Iniciais (Online)**
-
-- 09:30 — Check-in das equipas com jogos agendados.
-- 10:00 — Início previsto dos jogos dos playoffs.
-- Emparelhamentos, formato e restantes horários — A confirmar.
-
-## Sábado — 9 de janeiro de 2027
-
-**Playoffs — Quartos de Final e Meias-Finais (Online)**
+**Início dos Playoffs — Quartos de Final (Online)**
 
 A proposta de execução utiliza dois servidores para permitir que os quartos de final decorram em paralelo. A disponibilidade de servidores, árbitros e transmissão terá de ser confirmada antes da publicação do calendário definitivo.
 
@@ -47,9 +39,15 @@ A proposta de execução utiliza dois servidores para permitir que os quartos de
 | 1 | Quarto de Final 2 | BO3 | 10:00 |
 | 2 | Quarto de Final 3 | BO3 | 14:00 |
 | 2 | Quarto de Final 4 | BO3 | 14:00 |
-| 3 | Meia-Final 1 | BO3 | 18:00 |
-| 3 | Meia-Final 2 | BO3 | 18:00 |
-| 4 | Grande-Final  | BO3 | 15:00 |
+
+## Sábado — 9 de janeiro de 2027
+
+**Playoffs — Meias-Finais (Online)**
+
+| Janela | Jogo | Formato | Hora prevista |
+|---|---|---|---|
+| 1 | Meia-Final 1 | BO3 | 18:00 |
+| 1 | Meia-Final 2 | BO3 | 18:00 |
 
 Se não houver capacidade para jogos simultâneos, a Organização terá de rever as horas ou o calendário antes do início dos playoffs. As meias-finais só começarão depois de concluídos os quartos de final correspondentes e de ser assegurado um período razoável de descanso.
 
@@ -69,7 +67,7 @@ A Organização comunicará diretamente aos finalistas a hora obrigatória de ch
 
 ## Regras de presença e pontualidade
 
-1. As equipas deverão estar disponíveis pelo menos 60 minutos antes da hora marcada, salvo instrução diferente.
+1. As equipas deverão estar disponíveis pelo menos 30 minutos antes da hora marcada, salvo instrução diferente.
 2. Aplica-se uma tolerância de 15 minutos após a hora oficial de início. O incumprimento poderá resultar em FF.
 3. Um jogo só poderá começar mais cedo se ambas as equipas estiverem prontas e o administrador autorizar.
 4. A Organização poderá utilizar um calendário progressivo, mas deverá avisar ambas as equipas antes de antecipar um jogo.

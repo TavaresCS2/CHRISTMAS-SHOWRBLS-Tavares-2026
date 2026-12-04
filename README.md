@@ -26,7 +26,7 @@ O torneio só será realizado se existirem pelo menos 16 equipas com inscrição
 | 16 a 23 | 4 grupos, distribuídos de forma tão equilibrada quanto possível | 2 primeiras equipas de cada grupo |
 | 24 | 6 grupos de 4 equipas | 6 vencedoras de grupo + 2 melhores segundos classificados |
 
-Todos os jogos da fase de grupos são BO1 e disputados em Round Robin. Os playoffs terão oito equipas e serão disputados em eliminação simples. Os quartos de final e as meias-finais serão BO3 online, a 9 de janeiro de 2027. A Grande Final será BO3 LAN, a 10 de janeiro de 2027.
+Todos os jogos da fase de grupos são BO1 e disputados em Round Robin. Os playoffs terão oito equipas e serão disputados em eliminação simples. Os quartos de final serão BO3 online, a 8 de janeiro de 2027, e as meias-finais BO3 online, a 9 de janeiro de 2027. A Grande Final será BO3 LAN, a 10 de janeiro de 2027.
 
 Quando existirem 17 a 23 equipas, os quatro grupos poderão ter dimensões diferentes. Para comparar segundos classificados de grupos diferentes no cenário de 24 equipas não existe essa diferença: todos os grupos terão quatro equipas. Os critérios completos constam do `RULEBOOK.md`.
 
@@ -44,8 +44,8 @@ A inscrição custa **50 € por equipa**. A vaga só fica confirmada depois de 
 | Data | Fase | Local |
 |---|---|---|
 | 7 de janeiro de 2027 | Fase de Grupos | Online |
-| 8 de janeiro de 2027 | Início dos Playoffs — Rondas Iniciais | Online |
-| 9 de janeiro de 2027 | Quartos de Final e Meias-Finais | Online |
+| 8 de janeiro de 2027 | Início dos Playoffs — Quartos de Final | Online |
+| 9 de janeiro de 2027 | Meias-Finais | Online |
 | 10 de janeiro de 2027 | Grande Final BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
 
 Todos os horários serão publicados em **GMT (UTC+0)**. O calendário detalhado e as horas definitivas serão confirmados após o fecho das inscrições e a publicação dos grupos.
